@@ -1,0 +1,40 @@
+.about-page {
+  padding: 20px;
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+.about-page.light {
+  background-color: #fff;
+  color: #333;
+}
+.about-page.dark {
+  background-color: #333;
+  color: #fff;
+}
+.about-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.about-page .about-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.about-page h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+.about-page ul {
+  margin-left: 20px;
+}
+.about-page li {
+  margin-bottom: 8px;
+}
+.about-page code {
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+.about-page.dark code {
+  background-color: rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,66 @@
+.home-page {
+  padding: 20px;
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+.home-page.light {
+  background-color: #fff;
+  color: #333;
+}
+.home-page.dark {
+  background-color: #333;
+  color: #fff;
+}
+.home-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.home-page .theme-toggle {
+  text-align: right;
+  margin-bottom: 20px;
+}
+.home-page .counter,
+.home-page .countdown,
+.home-page .data-loading {
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+.home-page.dark .counter,
+.home-page.dark .countdown,
+.home-page.dark .data-loading {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.home-page button {
+  padding: 8px 16px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+}
+.home-page button:hover {
+  background-color: #0069d9;
+}
+.home-page button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+.home-page .countdown-controls {
+  margin-top: 10px;
+}
+.home-page .data-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.home-page .data-item {
+  background-color: rgba(0, 123, 255, 0.1);
+  padding: 8px;
+  border-radius: 4px;
+}
+.home-page.dark .data-item {
+  background-color: rgba(0, 123, 255, 0.2);
+}
