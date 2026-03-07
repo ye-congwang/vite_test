@@ -1,13 +1,10 @@
 import React from 'react';
-import { useTheme } from '../contexts/ThemeContext';
 import './AboutPage.css';
 
 const AboutPage: React.FC = () => {
-  // 使用ThemeContext
-  const { theme } = useTheme();
 
   return (
-    <div className={`about-page ${theme}`}>
+    <div className="about-page">
       <h1>关于本项目</h1>
       <div className="about-content">
         <h2>项目目标</h2>

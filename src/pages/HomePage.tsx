@@ -1,11 +1,8 @@
 import React, { useState, useEffect, useTransition, useDeferredValue } from 'react';
-import { useTheme } from '../contexts/ThemeContext';
 import { useCountdown } from '../hooks/useCountdown';
 import './HomePage.css';
 
 const HomePage: React.FC = () => {
-  // 使用ThemeContext
-  const { theme, setTheme } = useTheme();
   
   // 使用useState管理计数器
   const [count, setCount] = useState<number>(0);
@@ -44,21 +41,13 @@ const HomePage: React.FC = () => {
     });
   };
 
-  // 切换主题
-  const toggleTheme = () => {
-    setTheme(theme === 'light' ? 'dark' : 'light');
-  };
+
 
   return (
-    <div className={`home-page ${theme}`}>
+    <div className="home-page">
       <h1>前端面试高频考点演示</h1>
       
-      {/* 主题切换 */}
-      <div className="theme-toggle">
-        <button onClick={toggleTheme}>
-          切换到{theme === 'light' ? '深色' : '浅色'}主题
-        </button>
-      </div>
+
 
       {/* 计数器示例 */}
       <div className="counter">
